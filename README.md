@@ -5,6 +5,9 @@ InvoiceProof - Blockchain Invoice Verification System
 This project allows users to store and verify invoice proofs on Stellar blockchain using Soroban smart contract.  
 Each invoice is stored as a hash to ensure transparency, immutability, and data integrity.
 
+# Project Vision
+To become a trusted, decentralized invoice verification layer for Vietnamese SMEs, reducing trade fraud and enabling faster access to working capital.
+
 # Features
 - Store invoice proof on-chain
 - Verify invoice validity
