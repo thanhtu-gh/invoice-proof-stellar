@@ -1,32 +1,37 @@
 # Title
-InvoiceProof - Hệ Thống Xác Minh Hóa Đơn Trên Blockchain
+InvoiceProof - Blockchain Invoice Verification System
 
 # Description
-Dự án này giúp người dùng lưu trữ và xác minh hóa đơn trên blockchain Stellar bằng Soroban smart contract. 
-Mỗi hóa đơn được lưu dưới dạng hash để đảm bảo tính minh bạch, chống chỉnh sửa và giả mạo dữ liệu.
+This project allows users to store and verify invoice proofs on Stellar blockchain using Soroban smart contract.  
+Each invoice is stored as a hash to ensure transparency, immutability, and data integrity.
 
 # Features
-- Lưu bằng chứng hóa đơn lên blockchain
-- Xác minh tính hợp lệ của hóa đơn
-- Xem danh sách tất cả hóa đơn đã lưu
-- Xóa hóa đơn bởi chủ sở hữu
+- Store invoice proof on-chain
+- Verify invoice validity
+- List all stored invoices
+- Delete invoice (owner only)
 
 # Contract
-Contract Link:
-https://lab.stellar.org/r/testnet/contract/CBHJ4OEHVGXZVLWNUO4HSHGEYNTB4KIUQ2S3KQLJNKX7PGARQBARDWJ3
+Contract ID:'CBEXKXA4OJ4QRNFFY7XVOWGUDVCDG2G4Z2DUMUGXN2OI7WLGSHUAAG5R' 
 
-Transaction Hash:
-https://lab.stellar.org/r/testnet/contract/CBHJ4OEHVGXZVLWNUO4HSHGEYNTB4KIUQ2S3KQLJNKX7PGARQBARDWJ3
+Contract Link: 
+[View on Stellar Expert](https://stellar.expert/explorer/testnet/contract/CBEXKXA4OJ4QRNFFY7XVOWGUDVCDG2G4Z2DUMUGXN2OI7WLGSHUAAG5R)
+
+Deploy transaction:
+[Transaction hash](https://stellar.expert/explorer/testnet/tx/4dba630dd5027eb033dc5ecf90013d4589678929adcaa8ad8b9500fc943b3483)
+
+Invoke transaction: 
+[Transaction hash](https://stellar.expert/explorer/testnet/tx/2eb1bd376590d3d72feb08722bcacbfa0aa6e5240dd786bdb4659c1b317aa1ed)
 
 Contract Screenshot:
-
+<img width="1420" height="661" alt="image" src="https://github.com/user-attachments/assets/0326ecbf-e145-4a27-90ab-f41a03a6c3bc" />
 
 # Future Scopes
-- Tự động tạo hash hóa đơn
-- Xác thực ví blockchain thật
-- Xây dựng giao diện frontend
-- Upload và xác minh file PDF hóa đơn
-- Tích hợp hệ thống quản lý hóa đơn doanh nghiệp
+- Auto-generate invoice hash from PDF
+- Real wallet address verification
+- Build web frontend interface
+- Upload and verify PDF invoices
+- Integrate with enterprise invoice management systems
 
 # Profile
 Name: Hà Thị Thanh Tú
