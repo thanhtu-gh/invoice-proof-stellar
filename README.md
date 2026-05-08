@@ -36,8 +36,4 @@ Contract Screenshot:
 # Profile
 Name: Ha Thi Thanh Tu
 
-Skills:
-- Rust
-- Soroban Smart Contract
-- Stellar Blockchain
-- Web3 Development
+Skills: Rust, Soroban Smart Contract, Stellar Blockchain, Web3 Development
