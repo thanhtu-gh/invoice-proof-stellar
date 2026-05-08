@@ -34,7 +34,7 @@ Contract Screenshot:
 - Integrate with enterprise invoice management systems
 
 # Profile
-Name: Hà Thị Thanh Tú
+Name: Ha Thi Thanh Tu
 
 Skills:
 - Rust
